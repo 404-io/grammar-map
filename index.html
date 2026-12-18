@@ -25,12 +25,12 @@
 </header>
 <main class="workspace">
   <section id="viewport" class="viewport" aria-label="英文法のインタラクティブマップ">
-    <div class="canvas-head"><span class="online-dot"></span><span>文法マップ</span><span class="canvas-count" id="count"></span></div>
+    <div class="canvas-head"><span class="online-dot"></span><span id="view-label">文法マップ</span><span class="canvas-count" id="count"></span><button id="isolate" type="button" title="選んだ文法を中心に関連を整理">関連に集中</button></div>
     <div id="world" class="world"><svg id="edges" class="edges" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg><div id="nodes"></div></div>
     <div class="canvas-tools" aria-label="マップ操作">
       <button id="collapse" title="最初の階層に戻す" aria-label="最初の階層に戻す">↶<span>リセット</span></button>
       <button id="expand" title="全項目を展開" aria-label="全項目を展開">⊞<span>全展開</span></button>
-      <button id="links" class="active" aria-pressed="true" title="関連線を表示・非表示">⌁<span>関連線</span></button>
+      <button id="links" class="active" aria-pressed="true" title="関連線を表示・非表示">⌁<span id="link-label">選択中</span></button>
       <span class="tool-divider"></span>
       <button id="minus" title="縮小" aria-label="縮小">−</button><output id="zoom">100%</output><button id="plus" title="拡大" aria-label="拡大">+</button>
       <button id="fit" title="マップ全体を表示" aria-label="マップ全体を表示">⌗<span>全体</span></button>
@@ -44,8 +44,9 @@
   </aside>
 </main>
 <button id="show-panel" class="show-panel" aria-label="選択した項目の解説を開く"><span id="selection-label">英文法</span><span>解説 ↑</span></button>
-<dialog id="help"><div class="help-head"><h2>使い方</h2><button id="close-help" class="icon-btn" aria-label="閉じる">×</button></div><p>タップで枝を開閉し、解説を確認できます。マップは自由に移動・拡大縮小できます。</p><ul><li>検索から項目を選ぶと、その位置に移動します。</li><li>点線は別の分野と関連する文法です。解説の関連項目をタップすると移動します。</li><li>「全展開」で全ての枝を開き、「リセット」で最初の表示に戻せます。</li></ul><p>iPhoneではSafariの共有メニューから「ホーム画面に追加」を選ぶとアプリとして使えます。初回読み込み後はオフラインでも利用できます。</p><p class="muted">提示された2冊の文法目次を統合した独自の要約です。細かな語法・個別熟語は関連項目にまとめ、文法分類には学習英文法を採用しています。</p></dialog>
+<dialog id="help"><div class="help-head"><h2>使い方</h2><button id="close-help" class="icon-btn" aria-label="閉じる">×</button></div><p>タップで枝を開閉し、解説を確認できます。マップは自由に移動・拡大縮小できます。</p><ul><li>検索から項目を選ぶと、その位置に移動します。</li><li>点線は横断的な関連を示します。選択した項目の関連先は自動で展開されます。「関連に集中」で直接つながる項目だけを整理して表示できます。関連線ボタンで選択中・表示中すべて・非表示を切り替えます。</li><li>「全展開」で全ての枝を開き、「リセット」で最初の表示に戻せます。</li></ul><p>iPhoneではSafariの共有メニューから「ホーム画面に追加」を選ぶとアプリとして使えます。初回読み込み後はオフラインでも利用できます。</p><p class="muted">提示された2冊の文法目次を統合した独自の要約です。細かな語法・個別熟語は関連項目にまとめ、文法分類には学習英文法を採用しています。</p></dialog>
 <script src="./grammar-data.js"></script>
+<script src="./layout.js"></script>
 <script src="./app.js"></script>
 </body>
 </html>
