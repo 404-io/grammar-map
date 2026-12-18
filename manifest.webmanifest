@@ -1,0 +1,13 @@
+{
+ "name":"Grammar Map — 英文法の体系",
+ "short_name":"Grammar Map",
+ "description":"中学〜発展英文法をひとつのマインドマップで探索する。",
+ "id":"./",
+ "start_url":"./",
+ "scope":"./",
+ "display":"standalone",
+ "background_color":"#fffdf8",
+ "theme_color":"#fffdf8",
+ "lang":"ja",
+ "icons":[{"src":"./icon-192.png","sizes":"192x192","type":"image/png","purpose":"any"},{"src":"./icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]
+}
